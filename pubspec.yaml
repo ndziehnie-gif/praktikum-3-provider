@@ -1,0 +1,15 @@
+name: praktikum_provider_tugas
+description: "Aplikasi Daftar Tugas Mahasiswa dengan State Management Provider (Pertemuan 5)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+
+flutter:
+  uses-material-design: true
